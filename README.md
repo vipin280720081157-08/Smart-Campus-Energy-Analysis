@@ -129,5 +129,5 @@ The project uses a synthetic academic dataset rather than live electricity-meter
 
 ## Author
 
-Author: [Your Name]  
+Author: Vipin T K
 Department: Artificial Intelligence and Data Science
