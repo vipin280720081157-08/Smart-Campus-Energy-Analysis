@@ -126,8 +126,3 @@ The project uses a synthetic academic dataset rather than live electricity-meter
 - Use machine-learning models for energy-demand prediction.
 - Add alerts for unusually high consumption.
 - Deploy the system as a campus energy monitoring dashboard.
-
-## Author
-
-Author: Vipin T K
-Department: Artificial Intelligence and Data Science
